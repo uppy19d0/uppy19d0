@@ -1,34 +1,32 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile.svg" width="100%" alt="Luis Aneuris Tavarez · Software Engineer at Qik Banco Digital · Santo Domingo, Dominican Republic">
+</p>
 
-<img src="./assets/banner.svg" width="100%" alt="Luis Aneuris Tavarez — Backend and Production Engineering Leader" />
+<p align="center">
+  <a href="https://www.ltavarez.me">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/luis-aneuris-tavarez-de-jesus-a2400b174/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.ltavarez.me/blog">Writing</a> &nbsp; · &nbsp;
+  <a href="https://www.npmjs.com/~luisaneuris60">npm</a> &nbsp; · &nbsp;
+  <a href="https://hub.docker.com/u/uppython19">Docker Hub</a> &nbsp; · &nbsp;
+  <a href="mailto:luisaneuris60@gmail.com">Email</a>
+</p>
 
-<br />
+I build and run backend services at **Qik Banco Digital**. Over the past **9 years**, I’ve worked mostly in financial services, connecting digital banking products to core banking, payments and credit decision systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ltavarez.me-1f6feb?style=flat-square&labelColor=0d1117)](https://www.ltavarez.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Tavarez-0A66C2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/luis-aneuris-tavarez-de-jesus-a2400b174/)
-[![npm](https://img.shields.io/badge/npm-luisaneuris60-CB3837?style=flat-square&logo=npm&logoColor=white&labelColor=0d1117)](https://www.npmjs.com/~luisaneuris60)
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-uppython19-2496ED?style=flat-square&logo=docker&logoColor=white&labelColor=0d1117)](https://hub.docker.com/u/uppython19)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:luisaneuris60@gmail.com)
+My work spans code reviews, release coordination and incident response. I also teach programming and mentor engineers. Some of my open-source tools grew out of questions I bring to code reviews. Could this migration drop customer data? Could this log expose a personal identifier?
 
-</div>
+## Products I founded
 
-## About
+| Product | What you can do |
+| --- | --- |
+| **[ZeroBlind](https://zeroblind.digital)** | Monitor service availability, track vulnerabilities and get real-time alerts when something changes. |
+| **[MiSalario.do](https://misalario.do)** | Estimate take-home pay in the Dominican Republic, compare compensation and set savings goals. |
 
-Software engineer and backend engineering leader with **9 years** building and operating production systems, most of them in **digital banking and financial services**. I lead backend engineering and production operations for a digital banking ecosystem serving the Caribbean.
+## Open source
 
-I work across the whole lifecycle: architecture, implementation, deployment, incident response and continuous improvement. I care about systems that stay up, teams that grow and software people can trust.
+### [CedroDB](https://www.ltavarez.me/cedrodb) · Local vector database
 
-Outside of work I teach software development, mentor engineers and publish open-source tools.
-
-## Featured projects
-
-| Project | What it is |
-|---|---|
-| **[CedroDB](https://www.ltavarez.me/cedrodb)** | Local vector database written in Rust for RAG, agent memory and operational data. Hybrid search (BM25 + vector), atomic transactions, persistent jobs and verified backups. SDKs for Python and Node.js, plus Docker images. [Docs](https://www.ltavarez.me/cedrodb/docs/) |
-| **[MiSalario.do](https://www.ltavarez.me/blog/misalario-calculo-claro)** | Financial and career platform that helps people in the Dominican Republic understand their income, calculate compensation and plan savings. |
-| **[Migration Guard suite](https://www.npmjs.com/package/node-orm-migration-guard)** | Safety checks for database migrations across Prisma, TypeORM, Sequelize, Drizzle, Knex and MikroORM. |
-
-### CedroDB
+I built CedroDB in Rust to store documents and search them by keyword or meaning. It combines BM25 and vector search with atomic transactions, persistent jobs and verified backups for applications such as RAG and agent memory.
 
 ```bash
 docker pull uppython19/cedrodb      # server
@@ -38,15 +36,38 @@ npm install cedrodb                  # Node.js SDK
 
 [Docker Hub](https://hub.docker.com/r/uppython19/cedrodb) · [Dashboard image](https://hub.docker.com/r/uppython19/cedrodb-dashboard) · [PyPI](https://pypi.org/project/cedrodb/) · [npm](https://www.npmjs.com/package/cedrodb)
 
-## What I work on
+[Read the CedroDB docs →](https://www.ltavarez.me/cedrodb/docs/)
 
-- **Banking and FinTech:** digital banking products, core banking integrations, credit and risk platforms, payments.
-- **Production reliability:** observability, incident response, performance and business continuity.
-- **Platforms:** Kubernetes, OpenShift, AWS, Azure and Google Cloud, with event-driven architectures on Kafka and RabbitMQ.
-- **Identity and security:** authentication and authorization with Keycloak, PII-safe logging, safer migrations.
-- **Enterprise software:** ERP, CRM, retail, supermarkets and e-commerce, including Odoo and SAP Business One.
+### [Dominican Republic Map](https://www.ltavarez.me/docs) · Web and mobile
 
-## Technology
+Add an interactive map of the Dominican Republic to a web or mobile app. Use the geographic data separately if you want to build your own visualization.
+
+[Web](https://www.npmjs.com/package/dominican-republic-map) · [React Native](https://github.com/uppy19d0/react-native-dominican-republic-map) · [Flutter](https://pub.dev/packages/dominican_republic_map) · [Geodata](https://www.npmjs.com/package/dominican-republic-geodata)
+
+### More developer tools
+
+| Project | Use case |
+| --- | --- |
+| [Migration Guard](https://www.npmjs.com/package/node-orm-migration-guard) | Check migrations for risky changes across Prisma, TypeORM, Sequelize, Drizzle, Knex and MikroORM. |
+| [PII Safe Logger](https://www.npmjs.com/package/pii-safe-logger) | Redact personal information from structured JavaScript and TypeScript logs. |
+| [Container Memory Watch](https://www.npmjs.com/package/container-memory-watch) | Track memory use inside containers. |
+| [JWT Policy Guard](https://pypi.org/project/jwt-policy-guard/) | Check JWT policies in Python applications. |
+| [Sillar UI](https://github.com/uppy19d0/sillar-ui) | Build React interfaces with reusable components. |
+
+## GitHub
+
+[![Public repositories, stars, forks and primary languages](./assets/github.svg)](https://github.com/uppy19d0?tab=repositories)
+
+[Repositories](https://github.com/uppy19d0?tab=repositories) · [Dominican Republic ranking](https://user-badge.committers.top/dominican_republic/uppy19d0) · [How the metrics are calculated](./scripts/profile.py)
+
+## My everyday stack
+
+**Backend** · TypeScript, Node.js, NestJS, PostgreSQL, Redis, Kafka and Amazon SQS  
+**Delivery** · AWS, Docker, Kubernetes, GitLab CI/CD and Azure DevOps  
+**Production** · Dynatrace and CloudWatch for tracing requests, investigating latency and verifying releases.
+
+<details>
+<summary>More technologies I’ve worked with</summary>
 
 | Area | Tools |
 |---|---|
@@ -59,32 +80,12 @@ npm install cedrodb                  # Node.js SDK
 | **Data** | PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, Aurora, SQLite, MongoDB, DynamoDB, Redis, OpenSearch |
 | **ORMs** | Prisma, TypeORM, Sequelize, Drizzle, Knex, MikroORM, Hibernate, Entity Framework Core, Dapper |
 | **Observability and APIs** | Dynatrace, CloudWatch, IBM API Connect, Postman |
-| **Identity** | Keycloak |
+| **Identity** | Keycloak, Auth0 |
 
-## Open-source packages
+I’ve also worked on ERP, CRM, retail and e-commerce integrations with Odoo and SAP Business One.
 
-| Package | Purpose |
-|---|---|
-| [`cedrodb`](https://www.npmjs.com/package/cedrodb) | Rust vector database with Node.js and Python SDKs |
-| [`pii-safe-logger`](https://www.npmjs.com/package/pii-safe-logger) | Structured logger with PII redaction for JavaScript and TypeScript |
-| [`node-orm-migration-guard`](https://www.npmjs.com/package/node-orm-migration-guard) | Unified migration safety guard for Node.js ORMs |
-| [`dominican-republic-map`](https://www.npmjs.com/package/dominican-republic-map) | Interactive Dominican Republic SVG map for React and Web Components |
-| [`dominican-republic-geodata`](https://www.npmjs.com/package/dominican-republic-geodata) | Geographic data for the Dominican Republic |
-| [`container-memory-watch`](https://www.npmjs.com/package/container-memory-watch) | Container memory monitoring helper |
-| [`jwt-policy-guard`](https://pypi.org/project/jwt-policy-guard/) | JWT policy checks for Python |
+</details>
 
-Per-ORM guards: `prisma-` · `typeorm-` · `sequelize-` · `drizzle-` · `knex-` · `mikro-orm-` `migration-guard`. [All packages on npm](https://www.npmjs.com/~luisaneuris60)
+---
 
-## GitHub Statistics
-
-<div align="center">
-
-[![Ranking in the Dominican Republic](https://user-badge.committers.top/dominican_republic/uppy19d0.svg)](https://user-badge.committers.top/dominican_republic/uppy19d0)
-
-<br />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=uppy19d0&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb" alt="GitHub Statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uppy19d0&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=8" alt="Most Used Languages" />
-
-</div>
+Working on a banking integration or using one of my packages? [Get in touch](mailto:luisaneuris60@gmail.com) or open an issue in the project repository.
