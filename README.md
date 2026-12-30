@@ -75,23 +75,16 @@ npm install cedrodb                  # Node.js SDK
 
 Per-ORM guards: `prisma-` · `typeorm-` · `sequelize-` · `drizzle-` · `knex-` · `mikro-orm-` `migration-guard`. [All packages on npm](https://www.npmjs.com/~luisaneuris60)
 
-## GitHub
+## GitHub Statistics
 
 <div align="center">
 
 [![Ranking in the Dominican Republic](https://user-badge.committers.top/dominican_republic/uppy19d0.svg)](https://user-badge.committers.top/dominican_republic/uppy19d0)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=uppy19d0&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uppy19d0&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=8" alt="Most used languages" />
+<br />
 
-</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=uppy19d0&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb" alt="GitHub Statistics" />
 
-## Let's connect
-
-I'm open to conversations about backend architecture, production engineering, cloud-native systems, FinTech, technical leadership and open-source collaboration.
-
-<div align="center">
-
-[Portfolio](https://www.ltavarez.me) · [LinkedIn](https://www.linkedin.com/in/luis-aneuris-tavarez-de-jesus-a2400b174/) · [Blog](https://www.ltavarez.me/blog)
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uppy19d0&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=8" alt="Most Used Languages" />
 
 </div>
